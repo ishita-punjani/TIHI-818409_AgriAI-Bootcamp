@@ -94,4 +94,4 @@ The implementation and results will be documented as the project progresses.
 
 ---
 
-**Author:** [Your Name](https://https://github.com/ishita-punjani)
+**Author:** [Ishita Punjani](https://https://github.com/ishita-punjani)
